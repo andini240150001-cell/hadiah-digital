@@ -4,23 +4,30 @@ const surpriseSection = document.getElementById("surpriseSection");
 const letterText = document.getElementById("letterText");
 
 
-const message = `Sayang,
 
-I want to say something that may be simple, but sincere from my heart.
+const message = `hii ioo,
 
-Terima kasih sudah menjadi bagian dari hari-hariku. Terima kasih untuk setiap cerita, tawa, dan hal-hal kecil yang mungkin terlihat biasa bagi beberapa orang, namun sangat berarti buat aku. Terima kasih atas semua usahamu untuk memenuhi apa yang aku mau.
+I want to tell you something, something simple but truly sincere from the bottom of my heart.
 
-Aku nggak tahu bagaimana hari-hari kamu nanti, tetapi aku selalu berdoa semoga kamu dikelilingi hal-hal baik dan selalu bahagia, ya!
+Terima kasih sudah menjadi bagian dari hari-hariku. Terima kasih untuk setiap cerita, tawa, dan hal-hal kecil yang mungkin terlihat sederhana bagi orang lain, tetapi punya arti tersendiri buat aku.
 
-Jangan terlalu keras pada dirimu sendiri yaa.
-Kalau lelah, istirahat dulu!
-Kalau sedih, nggak apa-apa untuk menangis atau cerita ke aku, yaa.
+Aku mungkin nggak selalu bisa mengungkapkan semuanya lewat kata-kata, tetapi aku harap kamu tahu bahwa kehadiranmu adalah salah satu hal baik yang aku syukuri.
 
-I'm always here for you, always here.
+Aku nggak tahu bagaimana hari-hari kamu ke depannya. Namun, aku selalu berharap semoga langkahmu dipenuhi hal-hal baik, semoga apa yang sedang kamu perjuangkan menemukan jalannya, dan semoga kamu selalu punya alasan untuk tersenyum.
 
-Semoga kamu selalu punya alasan untuk tersenyum dan merasa bahagia, yaa.
+Jangan terlalu keras sama diri sendiri, ya. Kalau lelah, istirahat. Kalau sedih, nggak apa-apa untuk menangis. Kamu nggak harus selalu terlihat kuat setiap waktu.
 
-Jaga dirimu baik-baik! 💕`;
+And remember, you always have someone who wishes the best for you.
+
+Kamu selalu punya tempat tersendiri di hati aku.
+
+Teruslah tumbuh, teruslah bersinar, dan jangan pernah berhenti menjadi dirimu sendiri.
+
+Selamat melegenda yaa! 🦋
+
+With love,
+Tania 💙`;
+
 
 let typingTimer;
 function typeMessage(text, index = 0) {
