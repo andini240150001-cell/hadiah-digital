@@ -1,0 +1,80 @@
+:root {
+  --wine: #240811;
+  --wine-deep: #16050b;
+  --rose: #f08aa5;
+  --rose-light: #ffd6df;
+  --muted: #c9aab3;
+  --line: rgba(255, 203, 216, .18);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; min-height: 100vh; overflow-x: hidden; color: #fff3f5;
+  background: radial-gradient(ellipse at 50% 38%, #5a142c 0%, #310b1a 38%, var(--wine) 72%, var(--wine-deep) 100%);
+  font-family: "DM Sans", sans-serif;
+}
+#sparkles { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+#floating-hearts { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 1; }
+.ambient { position: fixed; width: 34rem; height: 34rem; border-radius: 50%; filter: blur(100px); opacity: .13; pointer-events: none; }
+.ambient-one { background: #f02d68; top: -18rem; left: -10rem; }
+.ambient-two { background: #a92b68; right: -18rem; bottom: -18rem; }
+.page-shell { position: relative; z-index: 2; width: min(100% - 32px, 850px); min-height: 100vh; margin: auto; display: flex; flex-direction: column; }
+.hero { min-height: 88vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 70px 12px 42px; }
+.eyebrow, .section-kicker { letter-spacing: .24em; font-size: .66rem; color: #e6a5b7; font-weight: 600; }
+.heart-stage { position: relative; width: 210px; height: 190px; display: grid; place-items: center; margin: 30px 0 8px; }
+.heart-shape { position: relative; z-index: 2; color: #ff6d91; font-size: 142px; line-height: 1; text-shadow: 0 0 12px #ff7198, 0 0 35px #f22e69, 0 0 75px rgba(255, 47, 105, .7); animation: heartbeat 1.55s ease-in-out infinite; }
+.heart-glow { position: absolute; width: 135px; height: 135px; border-radius: 50%; background: #ed285f; filter: blur(55px); opacity: .52; animation: glow 1.55s ease-in-out infinite; }
+.orbit { position: absolute; color: #ffd1dc; text-shadow: 0 0 15px #ff7b9d; animation: orbit 5s linear infinite; }
+.orbit-one { top: 16px; right: 22px; font-size: 22px; }
+.orbit-two { bottom: 20px; left: 17px; font-size: 17px; animation-delay: -2s; }
+.orbit-three { bottom: 40px; right: 10px; font-size: 14px; animation-delay: -3s; }
+h1, h2 { font-family: "Cormorant Garamond", serif; font-weight: 500; }
+h1 { font-size: clamp(3rem, 9vw, 5.2rem); margin: 8px 0 10px; line-height: .95; }
+h1 em, h2 em { color: var(--rose-light); font-weight: 500; }
+.hero-copy { color: #e5c4cd; line-height: 1.8; font-size: .95rem; margin: 12px 0 27px; }
+.primary-button, .secondary-button {
+  border: 1px solid rgba(255, 206, 219, .55); border-radius: 999px; padding: 14px 25px;
+  background: linear-gradient(135deg, #f18ba6, #c94c73); color: #300b19; font: 600 .9rem "DM Sans", sans-serif;
+  cursor: pointer; box-shadow: 0 8px 30px rgba(224, 64, 111, .2); transition: transform .2s, box-shadow .2s;
+}
+.primary-button:hover, .secondary-button:hover { transform: translateY(-3px); box-shadow: 0 12px 35px rgba(224, 64, 111, .35); }
+.primary-button span { font-size: 1.2rem; margin-left: 8px; }
+.tiny-note { color: #a97988; font-size: .7rem; letter-spacing: .12em; margin-top: 17px; }
+.letter-section, .surprise-section { padding: 38px 0 90px; text-align: center; }
+.hidden { display: none !important; }
+.letter-card, .surprise-card {
+  position: relative; max-width: 650px; margin: 20px auto 26px; padding: clamp(28px, 7vw, 58px);
+  border: 1px solid var(--line); border-radius: 8px 8px 8px 8px;
+  background: linear-gradient(145deg, rgba(255, 226, 234, .10), rgba(255, 226, 234, .035));
+  box-shadow: 0 22px 80px rgba(0,0,0,.22); backdrop-filter: blur(12px); text-align: left;
+}
+.letter-card::before, .surprise-card::before { content: ""; position: absolute; inset: 9px; border: 1px solid rgba(255, 210, 222, .09); pointer-events: none; }
+.letter-flourish { color: var(--rose); font-size: 2rem; text-align: center; }
+.letter-card h2 { font-size: clamp(2.5rem, 7vw, 3.8rem); text-align: center; margin: 4px 0 25px; }
+.letter-text { color: #f0dce1; font-family: "Cormorant Garamond", serif; font-size: clamp(1.25rem, 3vw, 1.55rem); line-height: 1.75; min-height: 180px; white-space: pre-line; }
+.signature { color: #d9aab8; font-family: "Cormorant Garamond", serif; font-size: 1.3rem; text-align: right; line-height: 1.5; margin-top: 28px; }
+.signature span { color: var(--rose-light); font-size: 1.8rem; }
+.secondary-button { display: inline-block; background: transparent; color: #ffe4eb; }
+.surprise-card { text-align: center; padding-top: 52px; }
+.big-heart { font-size: 4.5rem; color: #ff7799; text-shadow: 0 0 30px #f02d68; animation: heartbeat 1.4s infinite; }
+.surprise-card h2 { font-size: clamp(2.2rem, 6vw, 3.5rem); line-height: 1.1; margin: 20px 0; }
+.surprise-copy { color: #e5c4cd; line-height: 1.9; max-width: 460px; margin: 0 auto; }
+.final-line { margin: 32px 0 25px; color: var(--rose-light); letter-spacing: .08em; font-family: "Cormorant Garamond", serif; font-size: 1.5rem; }
+.final-line span { color: #ff7198; }
+.text-button { border: 0; background: none; color: #c995a5; cursor: pointer; font: .85rem "DM Sans", sans-serif; }
+footer { margin-top: auto; text-align: center; padding: 22px 0 26px; color: #936675; letter-spacing: .18em; font-size: .58rem; }
+footer span { color: #f17c9a; }
+.floating-heart { position: absolute; bottom: -35px; color: #ff8aa7; opacity: 0; text-shadow: 0 0 12px #f43e75; animation: float-up linear forwards; }
+@keyframes heartbeat { 0%, 100% { transform: scale(1); } 14% { transform: scale(1.12); } 28% { transform: scale(1); } 42% { transform: scale(1.08); } 58% { transform: scale(1); } }
+@keyframes glow { 50% { opacity: .8; transform: scale(1.2); } }
+@keyframes orbit { to { transform: rotate(360deg) translateX(9px) rotate(-360deg); } }
+@keyframes float-up { 0% { transform: translateY(0) rotate(0); opacity: 0; } 15% { opacity: .7; } 85% { opacity: .45; } 100% { transform: translateY(-110vh) rotate(35deg); opacity: 0; } }
+@media (max-width: 520px) {
+  .hero { min-height: 82vh; }
+  .heart-stage { transform: scale(.85); margin: 12px 0 0; }
+  .letter-section, .surprise-section { padding-top: 20px; }
+  .letter-card, .surprise-card { padding: 28px 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+}
