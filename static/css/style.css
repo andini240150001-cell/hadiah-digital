@@ -151,3 +151,19 @@ body {
 
 footer { color: #7098b8; }
 footer span { color: #75b9ed; }
+/* MEMPERJELAS TULISAN IOO DAN JUDUL KEJUTAN */
+.hero h1 em {
+  color: #397eae !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+
+.surprise-card h2 {
+  color: #244763 !important;
+}
+
+.surprise-card h2 em {
+  color: #397eae !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
