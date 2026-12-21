@@ -1,117 +1,64 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A Little Gift For You ♡</title>
-<style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  font-family: Georgia, serif;
-  background: linear-gradient(135deg,#f8dce5,#f4b9ca,#fce9e9);
-  color: #743b50;
-  overflow-x: hidden;
-}
-.card {
-  width: 100%;
-  max-width: 430px;
-  padding: 38px 25px;
-  text-align: center;
-  background: rgba(255,255,255,.83);
-  border: 2px solid white;
-  border-radius: 28px;
-  box-shadow: 0 12px 40px #a85e7650;
-}
-.heart { font-size: 55px; animation: beat 1.2s infinite; }
-h1 { font-size: 32px; margin: 15px 0; }
-p { line-height: 1.8; }
-button {
-  border: none;
-  background: #a94e70;
-  color: white;
-  padding: 14px 25px;
-  border-radius: 30px;
-  font-size: 15px;
-  cursor: pointer;
-  margin-top: 15px;
-}
-button:hover { background: #813751; }
-#letter {
-  display: none;
-  margin-top: 25px;
-  padding: 20px;
-  background: #fff0f4;
-  border-radius: 18px;
-  line-height: 1.9;
-  animation: appear .8s ease;
-}
-.footer { font-size: 12px; margin-top: 25px; }
-.floating {
-  position: fixed;
-  bottom: -30px;
-  animation: float 7s linear infinite;
-  pointer-events: none;
-}
-@keyframes beat {
-  50% { transform: scale(1.2); }
-}
-@keyframes appear {
-  from { opacity: 0; transform: translateY(15px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes float {
-  to { transform: translateY(-110vh) rotate(30deg); opacity: 0; }
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#240811">
+  <meta name="description" content="Sebuah hadiah kecil yang dibuat dengan penuh cinta.">
+  <title>A Little Gift For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./static/css/style.css">
 </head>
 <body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <canvas id="sparkles" aria-hidden="true"></canvas>
+  <div id="floating-hearts" aria-hidden="true"></div>
 
-<div class="card">
-  <div class="heart">💗</div>
-  <h1>A Little Gift For You</h1>
-  <p>Hai, seseorang yang spesial! ♡</p>
-  <p>Ada sesuatu kecil yang ingin aku berikan untukmu...</p>
+  <main class="page-shell">
+    <section class="hero" id="hero">
+      <p class="eyebrow">A LITTLE SOMETHING, JUST FOR YOU</p>
+      <div class="heart-stage" aria-label="Animasi hati berkilau">
+        <div class="heart-glow"></div>
+        <div class="heart-shape">♥</div>
+        <span class="orbit orbit-one">♥</span>
+        <span class="orbit orbit-two">✦</span>
+        <span class="orbit orbit-three">♥</span>
+      </div>
+      <h1>Untuk <em>sayang</em></h1>
+      <p class="hero-copy">Ada sesuatu kecil yang ingin aku berikan.<br>Luangkan sebentar, ya.</p>
+      <button class="primary-button" id="openLetter">
+        Buka hadiahmu <span aria-hidden="true">♡</span>
+      </button>
+      <p class="tiny-note">dibuat dengan sepenuh hati</p>
+    </section>
 
-  <button onclick="openLetter()">Buka Hadiahmu ♡</button>
+    <section class="letter-section hidden" id="letterSection">
+      <div class="section-kicker">A LETTER FROM ME TO YOU</div>
+      <div class="letter-card">
+        <div class="letter-flourish">✧</div>
+        <h2>Hai, <em>sayang.</em></h2>
+        <div class="letter-text" id="letterText"></div>
+        <p class="signature">Dengan sayang,<br><span>aku ♡</span></p>
+      </div>
+      <button class="secondary-button" id="surpriseButton">Ada satu kejutan lagi…</button>
+    </section>
 
-  <div id="letter">
-    <h2>Untuk Kamu 💌</h2>
-    <p>
-      Terima kasih sudah hadir dan menjadi bagian
-      dari cerita ini.
-      Semoga hari-harimu selalu dipenuhi kebahagiaan,
-      senyuman, dan hal-hal indah.
-    </p>
-    <p>Jangan lupa bahagia, ya! ♡</p>
-    <div style="font-size:30px">🌷💕🌷</div>
-  </div>
+    <section class="surprise-section hidden" id="surpriseSection">
+      <div class="surprise-card">
+        <div class="big-heart">♥</div>
+        <p class="section-kicker">ONE LAST THING</p>
+        <h2>Kalau dunia sedang ramai,<br><em>semoga kamu selalu punya tempat untuk pulang.</em></h2>
+        <p class="surprise-copy">Terima kasih sudah menjadi bagian indah dalam ceritaku. Jangan lupa bahagia, ya, sayang.</p>
+        <div class="final-line">You are loved. Always. <span>♡</span></div>
+        <button class="text-button" id="againButton">Lihat lagi dari awal ↺</button>
+      </div>
+    </section>
+    <footer>MADE WITH <span>♥</span> — A SMALL DIGITAL GIFT</footer>
+  </main>
 
-  <div class="footer">Made with love ♡</div>
-</div>
-
-<script>
-function openLetter() {
-  document.getElementById("letter").style.display = "block";
-}
-
-function createHeart() {
-  const heart = document.createElement("div");
-  heart.className = "floating";
-  heart.innerHTML = "💗";
-  heart.style.left = Math.random() * 100 + "vw";
-  heart.style.fontSize = (15 + Math.random()*20) + "px";
-  document.body.appendChild(heart);
-  setTimeout(() => heart.remove(), 7000);
-}
-setInterval(createHeart, 800);
-</script>
-
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
 </body>
 </html>
