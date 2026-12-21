@@ -78,3 +78,76 @@ footer span { color: #f17c9a; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
 }
+/* BABY BLUE THEME */
+:root {
+  --wine: #dceeff;
+  --wine-deep: #b9dcf7;
+  --rose: #75b9ed;
+  --rose-light: #eaf6ff;
+  --muted: #527b9e;
+  --line: rgba(255, 255, 255, .6);
+}
+
+body {
+  color: #244763;
+  background: radial-gradient(
+    ellipse at 50% 38%,
+    #ffffff 0%,
+    #e6f4ff 45%,
+    #c5e3fa 100%
+  );
+}
+
+.ambient-one { background: #8bc9f5; }
+.ambient-two { background: #b4dfff; }
+
+.eyebrow, .section-kicker { color: #568db9; }
+
+.heart-shape {
+  color: #83c5f4;
+  text-shadow: 0 0 12px #a8dcff, 0 0 35px #75b9ed;
+}
+
+.heart-glow { background: #83c5f4; }
+
+.orbit {
+  color: #75b9ed;
+  text-shadow: 0 0 15px #b4dfff;
+}
+
+.hero-copy, .surprise-copy { color: #527b9e; }
+
+.primary-button, .secondary-button {
+  background: linear-gradient(135deg, #d8efff, #83c5f4);
+  color: #244763;
+  border-color: #a8d8fa;
+}
+
+.letter-card, .surprise-card {
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,.8),
+    rgba(220,240,255,.6)
+  );
+  border-color: #b8ddf7;
+}
+
+.letter-text { color: #355b7a; }
+.signature { color: #527b9e; }
+.signature span { color: #75b9ed; }
+
+.big-heart {
+  color: #83c5f4;
+  text-shadow: 0 0 30px #a8dcff;
+}
+
+.final-line { color: #568db9; }
+.final-line span { color: #75b9ed; }
+
+.floating-heart {
+  color: #75b9ed;
+  text-shadow: 0 0 12px #b4dfff;
+}
+
+footer { color: #7098b8; }
+footer span { color: #75b9ed; }
