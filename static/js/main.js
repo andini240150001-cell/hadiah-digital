@@ -3,15 +3,24 @@ const letterSection = document.getElementById("letterSection");
 const surpriseSection = document.getElementById("surpriseSection");
 const letterText = document.getElementById("letterText");
 
-const message = `Aku cuma mau bilang terima kasih sudah hadir di hidupku.
 
-Mungkin aku tidak selalu pandai menyusun kata-kata, tapi aku harap kamu tahu kalau kehadiranmu berarti banyak buatku.
+const message = `Sayang,
 
-Semoga di hari-hari yang melelahkan, kamu tetap menemukan alasan untuk tersenyum. Semoga hal-hal baik selalu mendekat kepadamu, dan semoga kamu tidak pernah lupa betapa berharganya dirimu.
+I want to say something that may be simple, but sincere from my heart.
 
-Tidak harus ada hari istimewa untuk mengingatkan seseorang bahwa dia disayangi. Jadi, ini hadiah kecil dariku untukmu.
+Terima kasih sudah menjadi bagian dari hari-hariku. Terima kasih untuk setiap cerita, tawa, dan hal-hal kecil yang mungkin terlihat biasa bagi beberapa orang, namun sangat berarti buat aku. Terima kasih atas semua usahamu untuk memenuhi apa yang aku mau.
 
-Jaga diri baik-baik, ya, sayang. ♡`;
+Aku nggak tahu bagaimana hari-hari kamu nanti, tetapi aku selalu berdoa semoga kamu dikelilingi hal-hal baik dan selalu bahagia, ya!
+
+Jangan terlalu keras pada dirimu sendiri.
+Kalau lelah, istirahat dulu!
+Kalau sedih, nggak apa-apa untuk menangis atau cerita ke aku, yaa.
+
+I'm always here for you, always here.
+
+Semoga kamu selalu punya alasan untuk tersenyum dan merasa bahagia, yaa.
+
+Jaga dirimu baik-baik! 💕`;
 
 let typingTimer;
 function typeMessage(text, index = 0) {
