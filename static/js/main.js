@@ -12,7 +12,7 @@ Terima kasih sudah menjadi bagian dari hari-hariku. Terima kasih untuk setiap ce
 
 Aku nggak tahu bagaimana hari-hari kamu nanti, tetapi aku selalu berdoa semoga kamu dikelilingi hal-hal baik dan selalu bahagia, ya!
 
-Jangan terlalu keras pada dirimu sendiri.
+Jangan terlalu keras pada dirimu sendiri yaa.
 Kalau lelah, istirahat dulu!
 Kalau sedih, nggak apa-apa untuk menangis atau cerita ke aku, yaa.
 
