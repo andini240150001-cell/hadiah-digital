@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Gift For You ♡</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg,#f8dce5,#f4b9ca,#fce9e9);
+  color: #743b50;
+  overflow-x: hidden;
+}
+.card {
+  width: 100%;
+  max-width: 430px;
+  padding: 38px 25px;
+  text-align: center;
+  background: rgba(255,255,255,.83);
+  border: 2px solid white;
+  border-radius: 28px;
+  box-shadow: 0 12px 40px #a85e7650;
+}
+.heart { font-size: 55px; animation: beat 1.2s infinite; }
+h1 { font-size: 32px; margin: 15px 0; }
+p { line-height: 1.8; }
+button {
+  border: none;
+  background: #a94e70;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+button:hover { background: #813751; }
+#letter {
+  display: none;
+  margin-top: 25px;
+  padding: 20px;
+  background: #fff0f4;
+  border-radius: 18px;
+  line-height: 1.9;
+  animation: appear .8s ease;
+}
+.footer { font-size: 12px; margin-top: 25px; }
+.floating {
+  position: fixed;
+  bottom: -30px;
+  animation: float 7s linear infinite;
+  pointer-events: none;
+}
+@keyframes beat {
+  50% { transform: scale(1.2); }
+}
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes float {
+  to { transform: translateY(-110vh) rotate(30deg); opacity: 0; }
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="heart">💗</div>
+  <h1>A Little Gift For You</h1>
+  <p>Hai, seseorang yang spesial! ♡</p>
+  <p>Ada sesuatu kecil yang ingin aku berikan untukmu...</p>
+
+  <button onclick="openLetter()">Buka Hadiahmu ♡</button>
+
+  <div id="letter">
+    <h2>Untuk Kamu 💌</h2>
+    <p>
+      Terima kasih sudah hadir dan menjadi bagian
+      dari cerita ini.
+      Semoga hari-harimu selalu dipenuhi kebahagiaan,
+      senyuman, dan hal-hal indah.
+    </p>
+    <p>Jangan lupa bahagia, ya! ♡</p>
+    <div style="font-size:30px">🌷💕🌷</div>
+  </div>
+
+  <div class="footer">Made with love ♡</div>
+</div>
+
+<script>
+function openLetter() {
+  document.getElementById("letter").style.display = "block";
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "floating";
+  heart.innerHTML = "💗";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random()*20) + "px";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 7000);
+}
+setInterval(createHeart, 800);
+</script>
+
+</body>
+</html>
