@@ -5,7 +5,7 @@ const letterText = document.getElementById("letterText");
 
 
 
-const message = `hii ioo,
+const message = `hawoOoo,
 
 I want to tell you something, something simple but truly sincere from the bottom of my heart.
 
